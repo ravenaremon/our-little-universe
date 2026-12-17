@@ -330,7 +330,7 @@ answerMessage.addEventListener("click", function (event) {
 // GO TO YOUR SURPRISE
 document.getElementById("goToSurprise").addEventListener("click", function () {
   const gameScene = document.getElementById("gameScene");
-  const surpriseScene = document.getElementById("surpriseScene");
+  const finalMessage = document.getElementById("finalMessage");
 
   gameScene.animate(
     [{ opacity: 1 }, { opacity: 0 }],
@@ -343,14 +343,17 @@ document.getElementById("goToSurprise").addEventListener("click", function () {
     gameScene.hidden = true;
     gameScene.style.opacity = "";
 
-    surpriseScene.hidden = false;
+    finalMessage.hidden = false;
 
-    surpriseScene.animate(
+    finalMessage.animate(
       [{ opacity: 0 }, { opacity: 1 }],
       {
         duration: 1200,
-        easing: "ease-in-out"
+        easing: "ease-in-out",
+        fill: "forwards"
       }
     );
+
+    window.scrollTo(0, 0);
   };
 });
