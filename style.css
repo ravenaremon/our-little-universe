@@ -1268,3 +1268,34 @@ button:hover {
     margin-top: 40px;
   }
 }
+/* WIN SCREEN */
+
+#gameScene #winScreen {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  color: #F8F0E7;
+  background: rgba(16, 27, 53, 0.35);
+}
+
+#gameScene #winScreen h1 {
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(24px, 4vw, 42px);
+  margin-bottom: 15px;
+}
+
+#gameScene #winScreen p {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 23px;
+  margin: 8px 0;
+}
+
+#gameScene #winScreen button {
+  margin-top: 28px;
+}
