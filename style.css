@@ -1299,3 +1299,83 @@ button:hover {
 #gameScene #winScreen button {
   margin-top: 28px;
 }
+
+/* WIN SCREEN - NEW DESIGN */
+
+#gameScene #winScreen {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: min(88%, 620px);
+  padding: 45px 30px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  color: #F8F0E7;
+
+  background: rgba(12, 20, 48, 0.82);
+  border: 1px solid rgba(190, 190, 255, 0.35);
+  border-radius: 22px;
+
+  box-shadow:
+    0 0 35px rgba(112, 91, 220, 0.22),
+    0 15px 45px rgba(0, 0, 0, 0.35);
+
+  backdrop-filter: blur(8px);
+  z-index: 10;
+}
+
+#gameScene #winScreen h1 {
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(25px, 4vw, 39px);
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 0 0 18px;
+  color: #F8F0E7;
+  text-shadow: 0 0 18px rgba(160, 150, 255, 0.35);
+}
+
+#gameScene #winScreen p:first-of-type {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 27px;
+  margin: 0 0 15px;
+}
+
+#gameScene #winScreen p:nth-of-type(2) {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  margin: 0 0 28px;
+  color: rgba(248, 240, 231, 0.85);
+}
+
+#gameScene #winScreen button {
+  padding: 16px 30px;
+  border: 1px solid rgba(220, 210, 255, 0.55);
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #7771c9,
+    #555caa
+  );
+
+  color: white;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+
+  box-shadow: 0 5px 22px rgba(100, 90, 210, 0.3);
+  transition: 0.3s ease;
+}
+
+#gameScene #winScreen button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(130, 115, 235, 0.45);
+}
