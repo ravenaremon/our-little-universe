@@ -1379,3 +1379,93 @@ button:hover {
   transform: translateY(-3px);
   box-shadow: 0 8px 28px rgba(130, 115, 235, 0.45);
 }
+/* FINAL MESSAGE DESIGN */
+
+#finalMessage {
+  min-height: 100vh;
+  padding: 55px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#finalMessage .final-message-content {
+  width: min(100%, 1050px);
+  margin: 0 auto;
+  padding: 45px clamp(20px, 5vw, 65px) 35px;
+
+  background: rgba(12, 22, 58, 0.48);
+  border: 1px solid rgba(174, 143, 255, 0.55);
+  border-radius: 28px;
+
+  box-shadow:
+    0 0 25px rgba(126, 91, 220, 0.16),
+    inset 0 0 25px rgba(126, 91, 220, 0.06);
+}
+
+#finalMessage .final-eyebrow {
+  text-align: center;
+  margin: 0 0 30px;
+  color: #e2c8ff;
+  letter-spacing: 3px;
+  font-size: 14px;
+}
+
+#finalMessage .arabic-letter {
+  text-align: center;
+  color: #F8F0E7;
+  font-family: "Tajawal", sans-serif;
+  font-weight: 700;
+  font-size: clamp(17px, 2vw, 23px);
+  line-height: 2;
+}
+
+#finalMessage .arabic-letter p {
+  margin: 0 0 22px;
+}
+
+#finalMessage .arabic-letter p:last-child {
+  margin: 25px 0 12px;
+  color: #e4baff;
+  font-size: 30px;
+}
+
+#finalMessage .arabic-letter p:last-child::after {
+  content: " ♡";
+  color: #d8aaff;
+}
+
+#finalMessage .song-section {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#finalMessage .song-section p {
+  color: #e2c8ff;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  margin: 0 0 18px;
+}
+
+#finalMessage .song-section iframe {
+  display: block;
+  width: min(100%, 660px);
+  margin: 0 auto;
+  border-radius: 14px;
+}
+
+@media (max-width: 600px) {
+  #finalMessage {
+    padding: 25px 12px;
+  }
+
+  #finalMessage .final-message-content {
+    padding: 30px 17px;
+    border-radius: 20px;
+  }
+
+  #finalMessage .arabic-letter {
+    font-size: 17px;
+    line-height: 1.9;
+  }
+}
